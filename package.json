@@ -1,0 +1,22 @@
+{
+  "name": "selfgate-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SelfGate Agent — a Celo mainnet agent service gated by Self Agent ID (proof-of-human). Verified agents can request on-chain timestamped attestations; every transaction carries the ERC-8021 attribution tag issued at Loops House enrollment.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "compile": "node scripts/compile.js",
+    "deploy-attestation": "node scripts/deploy-attestation.js",
+    "register": "node scripts/register-erc8004.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4"
+  },
+  "devDependencies": {
+    "solc": "^0.8.28"
+  }
+}
