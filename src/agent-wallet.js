@@ -22,9 +22,11 @@ import { withTag, parseDataSuffix } from './tag.js';
 export function loadAgentWallet(config, provider = null) {
   let raw;
   try {
-    raw = JSON.parse(readFileSync(config.agentWalletFile, 'utf8'));
+    raw = config.agentWalletJson
+      ? JSON.parse(config.agentWalletJson)
+      : JSON.parse(readFileSync(config.agentWalletFile, 'utf8'));
   } catch (err) {
-    throw new Error(`Cannot read agent wallet file (${config.agentWalletFile}): ${err.message}`);
+    throw new Error(`Cannot read agent wallet (${config.agentWalletJson ? 'AGENT_WALLET_JSON' : config.agentWalletFile}): ${err.message}`);
   }
   if (!raw.private_key || !raw.address) {
     throw new Error('Agent wallet file must contain { address, private_key }');

@@ -55,7 +55,9 @@ export function loadConfig(env = process.env) {
 
     // Agent wallet key file. Default: the workspace file one level above the
     // repo (kept OUT of the repo; never commit a key file — see .gitignore).
+    // Hosted deployments may instead pass the same JSON via AGENT_WALLET_JSON.
     agentWalletFile: env.AGENT_WALLET_FILE ?? resolve(REPO_ROOT, '..', 'agent-wallet.json'),
+    agentWalletJson: env.AGENT_WALLET_JSON ?? null,
 
     // Self gate: 'onchain' reads the Self registry on Celo mainnet;
     // 'mock' uses SELF_MOCK_VERIFIED (comma-separated addresses) for local tests/demos.
