@@ -1,0 +1,9 @@
+node_modules
+.env
+*.log
+.git
+test
+contracts
+scripts
+logo.webp
+README.md
