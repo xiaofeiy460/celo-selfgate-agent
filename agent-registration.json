@@ -3,8 +3,8 @@
   "name": "SelfGate Agent",
   "description": "A Celo mainnet agent service gated by Self Agent ID. Only agents backed by a fresh human proof (hasHumanProof && isProofFresh, read from the Self registry on Celo) can request jobs. The service writes timestamped on-chain attestations of content digests via AttestationLog; every transaction carries the project's ERC-8021 attribution tag.",
   "services": [
-    { "name": "web", "endpoint": "https://selfgate-agent.example/" },
-    { "name": "A2A", "endpoint": "https://selfgate-agent.example/" }
+    { "name": "web", "endpoint": "https://celo-selfgate-agent.onrender.com/" },
+    { "name": "A2A", "endpoint": "https://celo-selfgate-agent.onrender.com/" }
   ],
   "x402Support": true,
   "active": true,
