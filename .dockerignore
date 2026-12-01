@@ -3,7 +3,6 @@ node_modules
 *.log
 .git
 test
-contracts
 scripts
 logo.webp
 README.md
